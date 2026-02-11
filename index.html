@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MOBILE MANTRA & Internet Point</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f5f5f5;
+}
+
+header{
+background:linear-gradient(45deg,#0d6efd,#ff6600);
+color:white;
+text-align:center;
+padding:30px 15px;
+}
+
+section{
+background:white;
+margin:15px;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#0d6efd;
+margin-top:0;
+}
+
+ul{
+line-height:1.8;
+padding-left:20px;
+}
+
+.button{
+display:inline-block;
+padding:10px 15px;
+margin:5px 0;
+background:#ff6600;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.gallery img{
+width:100%;
+max-width:180px;
+margin:5px;
+border-radius:10px;
+}
+
+input, textarea{
+width:100%;
+padding:8px;
+margin:5px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0d6efd;
+color:white;
+padding:10px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.review-box{
+background:#f1f1f1;
+padding:10px;
+margin-top:10px;
+border-radius:8px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MOBILE MANTRA & Internet Point</h1>
+<p><b>Smart Phones, Smart EMI & Smart Online Solutions</b></p>
+</header>
+
+<section>
+<h2>👤 About Us</h2>
+<p><b>Owner:</b> Sushil Kumar</p>
+<p><b>Experience:</b> 10 Years</p>
+<p><b>Established:</b> 2015</p>
+</section>
+
+<section>
+<h2>📱 Mobile Services</h2>
+<ul>
+<li>New Mobile EMI पर उपलब्ध</li>
+<li>Second Hand Mobile Sale</li>
+<li>Mobile Repair (Hardware & Software)</li>
+<li>Display / Touch / Battery Change</li>
+<li>Software Update / Flash</li>
+<li>Mobile Accessories</li>
+</ul>
+
+<h2>💰 Financial Services</h2>
+<ul>
+<li>Money Transfer</li>
+<li>AEPS Service</li>
+<li>Cash Withdrawal</li>
+<li>Mobile Recharge</li>
+<li>DTH Recharge</li>
+<li>Electricity Bill Payment</li>
+</ul>
+
+<h2>🆔 Government & Online Services</h2>
+<ul>
+<li>PAN Card Apply / Correction</li>
+<li>Insurance Payment</li>
+</ul>
+
+<h2>🖨 Printing & Documentation</h2>
+<ul>
+<li>Photocopy (Xerox)</li>
+<li>Printout (Black & Color)</li>
+<li>Scan Service</li>
+<li>Lamination</li>
+<li>Passport Size Photo</li>
+</ul>
+</section>
+
+<section>
+<h2>🖼 Work Photo Gallery</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/180">
+<img src="https://via.placeholder.com/180">
+<img src="https://via.placeholder.com/180">
+<img src="https://via.placeholder.com/180">
+</div>
+</section>
+
+<section>
+<h2>📍 Our Location</h2>
+<p>
+SHOP NO. 201, KHATA NO. 991 1648 1649 KHASRA NO 236,<br>
+STREET NO. 3 SECTOR 26-A,<br>
+MANDI GOBINDGARH, Fatehgarh Sahib, Punjab - 147301
+</p>
+
+<iframe 
+src="https://maps.google.com/maps?q=MANDI%20GOBINDGARH&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" height="250" style="border:0;">
+</iframe>
+<br><br>
+
+<a class="button" href="tel:+917352694333">📞 Call Now</a>
+<a class="button" href="https://wa.me/917352694333">💬 WhatsApp</a>
+<a class="button" href="mailto:iamsushilaryan@gmail.com">📧 Email</a>
+
+<p><b>GST Number:</b> 03GJWPK7027J1ZO</p>
+</section>
+
+<section>
+<h2>⭐ Customer Reviews</h2>
+
+<input type="text" id="name" placeholder="Your Name">
+<textarea id="comment" placeholder="Write your review"></textarea>
+<button onclick="addReview()">Submit Review</button>
+
+<div id="reviews"></div>
+
+</section>
+
+<footer>
+© 2026 MOBILE MANTRA & Internet Point | All Rights Reserved
+</footer>
+
+<script>
+function addReview(){
+let name=document.getElementById("name").value;
+let comment=document.getElementById("comment").value;
+
+if(name=="" || comment==""){
+alert("Please fill all fields");
+return;
+}
+
+let reviewDiv=document.createElement("div");
+reviewDiv.className="review-box";
+reviewDiv.innerHTML="<b>"+name+"</b><p>"+comment+"</p>";
+
+document.getElementById("reviews").appendChild(reviewDiv);
+
+document.getElementById("name").value="";
+document.getElementById("comment").value="";
+}
+</script>
+
+</body>
+</html>
